@@ -1,0 +1,16 @@
+{
+  "userId": "user12345",
+  "username": "ass",
+  "email": "ass@gmail.com",
+  "preferences": {
+    "theme": "dark",
+    "language": "ru"
+  },
+  "notifications": [
+    {
+      "id": 40,
+      "type": "info",
+      "message": "Добро пожаловать в ваш личный кабинет!"
+    }
+  ]
+}
